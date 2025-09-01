@@ -1,0 +1,46 @@
+.third{
+    display: flex;
+    justify-content: space-around;
+}
+.seven{
+    background: black;
+    color: white;
+   
+}
+.first i{
+    padding-top: 25px;
+    color: tomato;
+}
+.three{
+    display: flex;
+    grid-gap: 100px;
+    padding-left: 200px;
+    padding-top: 50px;
+}
+button{
+    background: tomato;
+    color: white;
+    border-radius: 15px;
+    width: 150px;
+    height: 50px;
+    border: none;
+}
+.two h2{
+    color: grey;
+}
+.cat2{
+    display: flex;
+    justify-content: space-between;
+    grid-gap: 120px;
+}
+.cat3{
+    background: rgb(250, 241, 225); 
+}
+.image1{
+    display: flex;
+    justify-content: stretch;
+    grid-gap: 1000px;
+}
+
+
+

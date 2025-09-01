@@ -1,0 +1,33 @@
+.one{
+    display: flex;
+    grid-gap: 1300px;
+}
+.one i{
+    padding-top: 20px;
+}
+p{
+    padding-top: 500px;
+    font-size: 20px;
+    padding-bottom: 150px;
+    padding-top: 25px;
+}
+
+button{
+        background: tomato;
+        color: white;
+        border-radius: 15px;
+        width: 550px;
+        height: 50px;
+        border: none;
+    }
+button:hover{
+        width: 180px;
+        height: 80px;
+        box-shadow: 2px 2px 2px 2px gray;
+        transition-duration: 2s;
+        transform: scale(2,1,1);
+    }
+.three{
+    padding-bottom: 350px;
+}
+

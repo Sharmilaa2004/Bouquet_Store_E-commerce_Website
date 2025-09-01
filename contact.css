@@ -1,0 +1,85 @@
+.first i{
+    color: tomato;
+    padding-top: 20px;
+}
+.image1{
+    display: flex;
+    grid-gap: 1000px;
+}
+
+.one h1{
+font-size: 50px;
+}
+.one p{
+    font-size: 20px;
+}
+.third{
+    display: flex;
+   grid-gap: 200px;
+   padding-left: 200px;
+}
+.seven{
+     background: url(../images/30.jpg);
+    padding: 100px;
+    color: white;
+}
+body{
+    font-family: "Wittgenstein", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+  
+.phone1{
+display: flex;
+grid-gap: 70px;
+}
+.on{
+    padding-left: 100px;
+}
+.button button{
+    background: tomato;
+    color: white;
+    border-radius: 15px;
+    width: 150px;
+    height: 50px;
+    border: none;
+}
+.button button:hover{
+    width: 180px;
+    height: 80px;
+    box-shadow: 2px 2px 2px 2px gray;
+    transition-duration: 2s;
+    transform: scale(2,1,1);
+}
+.all{
+    display: flex;
+}
+.name input{
+    width: 500px;
+    height: 30px;
+    border-radius: 15px ;
+    
+}
+.email input{
+    width: 500px;
+    height: 30px;
+    border-radius: 15px;
+    
+}
+.comment input{
+    width: 500px;
+    height: 150px;
+    border-radius: 15px;
+   
+}
+.cat2{
+    display: flex;
+    justify-content: space-between;
+    grid-gap: 120px;
+}
+.cat3{
+    background: rgb(250, 241, 225);
+    padding-top: 50px; 
+    margin-top: 100px;
+}

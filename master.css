@@ -1,0 +1,228 @@
+.seven::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url(../images/2.jpg);
+    padding: 100px;
+    color: white;
+    opacity: 60%; /* Adjust opacity */
+    z-index: -1;
+}
+
+body{
+    font-family: "Wittgenstein", serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.third{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.six button{
+    background: tomato;
+    color: white;
+    border-radius: 15px;
+    width: 150px;
+    height: 50px;
+    border: none;
+}
+.six h1{
+    font-size: 50px;
+}
+.six p{
+    font-size: 25px;
+    font-weight: 100px;
+}
+
+.twelve{
+    display: flex;
+    padding-left: 100px;
+    justify-content: space-between;
+    grid-gap: 120px;
+    background: rgb(241, 224, 190);
+    padding: 100px;
+}
+.twelve h3{
+    color: rgb(252, 100, 73);
+
+}
+.twenty{
+    padding-left: 100px;
+}
+.twenty h4{
+    color: tomato;
+}
+.twenty h1{
+    font-size: 50px;
+}
+.twenty p{
+    font-size: 25px;
+}
+.fourty{
+    display: flex;
+    padding-top: 200px;
+}
+.fourty img{
+    padding-left: 50px;
+    padding-bottom: 100px;
+}
+.beach{
+    display: flex;
+    padding-left: 100px;
+    justify-content: space-between;
+    grid-gap: 70px;
+}
+.key{
+    display: flex;
+    padding-left: 100px;
+    justify-content: space-between;
+    grid-gap: 70px;
+}
+.was{
+    padding-top: 100px;
+}
+.eighty h1{
+    font-size: 50px;
+}
+.eighty p{
+    font-size: 25px;
+}
+.eighty{
+    padding: 70px;
+}
+.eighty h3{
+    color: tomato;
+}
+.apple{
+    background: rgb(250, 241, 225); 
+}
+.was h3{
+    color: grey;
+}
+.orange{
+    display: flex;
+    padding-top: 150px;
+    background: black;
+}
+.hello img{
+    padding-left: 50px;
+    padding-bottom: 80px;
+}
+.hi{
+    padding-left: 100px;
+    padding-top: 100px;
+}
+.hi h4{
+    color: tomato;
+}
+.hi h1{
+    font-size: 50px;
+    color: white;
+}
+.hi p{
+    font-size: 25px;
+}
+.hi button{
+background: tomato;
+color: white;
+border-radius: 15px;
+width: 150px;
+height: 50px;
+border: none;
+}
+.date{
+    padding-left: 100px;
+}
+.date h3{
+    color: tomato;
+}
+.date h1{
+    font-size: 50px;
+}
+.date p{
+    font-size: 25px;
+}
+.sun3{
+    display: flex;
+}
+.sun2{
+    padding-left: 25px;
+}
+.sun5{
+    display: flex;
+    padding: 100px;
+    justify-content: space-evenly;
+    padding-left: 100px;
+}
+.sun p{
+    font-size: 17px;
+}
+.star p{
+    font-size: 17px;
+}
+.moon p{
+    font-size: 17px;
+}
+.cat2{
+    display: flex;
+    justify-content: space-between;
+    grid-gap: 120px;
+}
+.cat3{
+    background: rgb(250, 241, 225); 
+}
+.twenty button{
+    background: tomato;
+    color: white;
+    border-radius: 15px;
+    width: 150px;
+    height: 50px;
+    border: none;
+}
+.star1{
+    display: flex;
+}
+.moon1{
+    display: flex;
+}
+.star3{
+    padding-left: 25px;
+}
+.moon3{
+    padding-left: 25px;
+}
+.six button:hover{
+    width: 180px;
+    height: 80px;
+    box-shadow: 2px 2px 2px 2px gray;
+    transition-duration: 2s;
+    transform: scale(2,1,1);
+}
+.hi button:hover{
+    width: 180px;
+    height: 80px;
+    box-shadow: 2px 2px 2px 2px gray;
+    transition-duration: 2s;
+    transform: scale(2,1,1);
+}
+.twenty button:hover{
+    width: 180px;
+    height: 80px;
+    box-shadow: 2px 2px 2px 2px gray;
+    transition-duration: 2s;
+    transform: scale(2,1,1);
+}
+.image1{
+    display: flex;
+    grid-gap: 1000px;
+}
+.first i{
+    color: tomato;
+}
+
+

@@ -1,0 +1,138 @@
+.first:hover h3{
+    transform: translate(white);
+}
+
+body{
+    font-family: "Wittgenstein", serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.third{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.four h1{
+    font-size: 50px;
+    font-weight: 500px;
+}
+.four p{
+    font-size: 25px;
+    font-weight: 600px;
+}
+.fourty{
+    display: flex;
+    padding-top: 200px;
+    background: rgb(244, 238, 228);
+}
+.fourty img{
+    padding-left: 50px;
+    padding-bottom: 100px;
+}
+.twenty{
+    padding-left: 100px;
+}
+.twenty h4{
+    color: tomato;
+}
+.twenty h1{
+    font-size: 50px;
+}
+.twenty p{
+    font-size: 20px;
+}
+.twenty button{
+    background: tomato;
+    color: white;
+    border-radius: 15px;
+    width: 150px;
+    height: 50px;
+    border: none;
+}
+button:hover{
+    box-shadow: 2px 2px 1px 1px gray;
+}
+.story{
+    padding-left: 100px;
+    padding-top: 100px
+}
+.story h1{
+    font-size: 50px;
+}
+.story p{
+    font-size: 20px;
+}
+.story h3{
+    color: tomato;
+}
+.story1{
+    display: flex;
+    padding-top: 100px;
+    background: black;
+    color: white;
+}
+.image{
+    padding-left: 100px;
+}
+.one{
+    background: url(..//images/31.jpg);
+    color: white;
+}
+.ten{
+    padding-left: 150px;
+    padding-top: 100px;
+}
+.vision{
+    padding-left: 150px;
+}
+.mission{
+    padding-left: 150px;
+}
+.vision1{
+    display: flex;
+   
+}
+.vision h2{
+    font-size: 25px;
+}
+.vision p{
+    font-size: 19px;
+}
+.mission h2{
+    font-size: 25px;
+}
+.mission p{
+    font-size: 19px;
+}
+.total{
+    display: flex;
+    justify-content: space-around;
+}
+.queen h4{
+   color: tomato;
+}
+.queen h1{
+    font-size: 50px;
+}
+.queen p{
+    font-size: 22px;
+}
+.owner1{
+    padding-left: 70px;
+}
+.owner1 h3{
+    font-size: 22px;
+}
+.cat2{
+    display: flex;
+    justify-content: space-between;
+    grid-gap: 120px;
+}
+.cat3{
+    background: rgb(250, 241, 225); 
+}
+.sum{
+    background: rgb(250, 241, 225); 
+}

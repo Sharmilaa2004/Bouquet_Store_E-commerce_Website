@@ -1,0 +1,89 @@
+.all{
+    display: flex;
+    justify-content: stretch;
+    grid-gap: 1200px;
+}
+.ninty:hover img{
+    transform:scale(1.1)
+}
+.park:hover img{
+    transform:scale(1.1)
+}
+.flower:hover img{
+    transform:scale(1.1)
+}
+.pen:hover img{
+    transform:scale(1.1)
+}
+.pencil:hover img{
+    transform:scale(1.1)
+}
+.winkle:hover img{
+    transform:scale(1.1)
+}
+.white:hover img{
+    transform:scale(1.1)
+}
+
+.third{
+    display: flex;
+    justify-content: space-around;
+}
+.seven{
+    background: black;
+    color: white;
+   
+}
+.first i{
+    padding-top: 25px;
+    color: tomato;
+}
+.box{
+    color: gray;
+    width: 200px;
+    height: 10px;
+}
+.beach{
+        display: flex;
+        padding-left: 100px;
+        justify-content: space-between;
+        grid-gap: 70px;
+}
+.key{
+        display: flex;
+        padding-left: 100px;
+        justify-content: space-between;
+        grid-gap: 70px;
+}
+.was{
+        padding-top: 100px;
+}
+.wedding{
+    display: flex;
+    padding-left: 100px;
+        justify-content: space-between;
+        grid-gap: 70px;
+}
+.cat2{
+    display: flex;
+    justify-content: space-between;
+    grid-gap: 120px;
+}
+.cat3{
+    background: rgb(250, 241, 225); 
+}
+.image1{
+    display: flex;
+    justify-content: stretch;
+    grid-gap: 1000px;
+}
+
+
+
+
+
+
+
+
+
+
